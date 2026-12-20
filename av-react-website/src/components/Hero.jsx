@@ -13,7 +13,7 @@ const Hero = ({ setHeroHeightRef }) => {
   return (
     <div id="home" className="hero-container" ref={heroRef}>
       <video autoPlay muted loop playsInline className="bg-video">
-        <source src={`${process.env.PUBLIC_URL}/assets/hero.mp4`} type="video/mp4" />
+        <source src={`${import.meta.env.BASE_URL}assets/hero.mp4`} type="video/mp4" />
       </video>
 
       <div className="overlay" />

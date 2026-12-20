@@ -27,7 +27,7 @@ const CustomNavbar = ({ heroHeight }) => {
       <Container>
         <Navbar.Brand href="/">
           <img
-            src={`${process.env.PUBLIC_URL}/assets/av-logo.png`}
+            src={`${import.meta.env.BASE_URL}assets/av-logo.png`}
             alt="AV Built Construction Logo"
             height="50"
             className="d-inline-block align-middle"
